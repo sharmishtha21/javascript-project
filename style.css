@@ -1,0 +1,132 @@
+:root {
+    --red: #ff3c3c;
+    --violet: #8a2be2;
+    --blue: #1e90ff;
+    --black: #0f0f0f;
+    --white: #ffffff;
+    --card-bg: #1a1a1a;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+    background: linear-gradient(135deg, var(--black), var(--violet));
+    color: var(--white);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+.container {
+    background: var(--black);
+    padding: 25px;
+    width: 420px;
+    border-radius: 12px;
+    box-shadow: 0 0 20px rgba(138,43,226,0.5);
+}
+
+h1 {
+    text-align: center;
+    margin-bottom: 20px;
+    color: var(--blue);
+}
+
+.summary {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 20px;
+}
+
+.summary div {
+    background: var(--card-bg);
+    padding: 10px;
+    border-radius: 8px;
+    width: 48%;
+    text-align: center;
+}
+
+.income { border-left: 5px solid var(--blue); }
+.expense { border-left: 5px solid var(--red); }
+
+.filters {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 15px;
+}
+
+.filters button {
+    flex: 1;
+    margin: 0 3px;
+    padding: 6px;
+    border: none;
+    border-radius: 6px;
+    background: var(--violet);
+    color: var(--white);
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.filters button:hover {
+    background: var(--blue);
+}
+
+form input, form select, form button {
+    width: 100%;
+    padding: 8px;
+    margin: 6px 0;
+    border: none;
+    border-radius: 6px;
+}
+
+form input, form select {
+    background: var(--card-bg);
+    color: var(--white);
+}
+
+form button {
+    background: var(--violet);
+    color: var(--white);
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+form button:hover {
+    background: var(--blue);
+}
+
+.transaction-list {
+    max-height: 220px;
+    overflow-y: auto;
+}
+
+.transaction {
+    background: var(--card-bg);
+    padding: 10px;
+    margin: 8px 0;
+    border-radius: 6px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.transaction.income-item { border-left: 5px solid var(--blue); }
+.transaction.expense-item { border-left: 5px solid var(--red); }
+
+.actions button {
+    margin-left: 5px;
+    padding: 4px 6px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    color: var(--white);
+}
+
+.edit-btn { background: var(--blue); }
+.delete-btn { background: var(--red); }
